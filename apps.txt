@@ -1,0 +1,21 @@
+# Productivity and General Apps
+mpv
+zen-browser-bin-flatpak
+whatsapp-for-linux-bin-flatpak
+google-chrome
+surfshark-vpn-bin-flatpak
+cursor-bin-flatpak
+upwork-flatpak
+zoom-flatpak
+transmission-gtk
+p7zip
+warp-terminal-bin-flatpak
+spotify-flatpak
+insomnia-bin-flatpak
+figma-linux-bin-flatpak
+loom-desktop-flatpak
+flameshot
+
+# Development Tools
+nodejs-nvm
+bun
